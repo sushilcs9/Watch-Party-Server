@@ -1,0 +1,12 @@
+{
+  "name": "watch-party-server",
+  "version": "1.0.0",
+  "description": "Signaling server for the Watch Party browser extension. Relays playback sync events (play/pause/seek) and WebRTC voice chat signaling between two or more browsers in the same room.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
